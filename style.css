@@ -1,0 +1,95 @@
+* { box-sizing: border-box; }
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#071018 0%, #0d2430 100%);
+  color: #fff;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.site-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 6%;
+  background: rgba(0,0,0,0.25);
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+  position: sticky;
+  top:0;
+  z-index: 50;
+}
+
+.brand h1{
+  margin:0;
+  font-size:1.25rem;
+  letter-spacing:0.5px;
+}
+.brand p{ margin:0; font-size:0.85rem; color:var(--muted); }
+
+.top-nav a{
+  color: #fff;
+  text-decoration:none;
+  margin-left:18px;
+  font-weight:600;
+  opacity:0.95;
+}
+.top-nav a:hover{ color:var(--accent); }
+
+.hero{
+  padding:40px 6%;
+  text-align:left;
+  border-bottom: 1px solid rgba(255,255,255,0.03);
+}
+.hero-inner h2{ margin:0 0 10px 0; font-size:2rem; color:#ffd; }
+.hero-inner p{ margin:0; color: #cbd5db; max-width:900px; }
+
+.gallery{
+  padding:28px 6%;
+}
+.gallery h2{ margin:0 0 18px 0; font-size:1.5rem; color:#fff; }
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap:18px;
+}
+
+/* Card for each video */
+.card{
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding:12px;
+  border-radius:10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
+.card h3{ margin:0 0 8px 0; font-size:1rem; color:#fff; }
+.video-wrapper{ position:relative; padding-top:56.25%; overflow:hidden; border-radius:8px; background:#000; }
+.video-wrapper iframe{
+  position:absolute; top:0; left:0; width:100%; height:100%; border:0;
+}
+.source{ margin-top:8px; font-size:0.85rem; color:var(--muted); }
+.source a{ color:var(--muted); text-decoration:underline; }
+.source a:hover{ color:var(--accent); }
+
+/* About & contact */
+.about, .contact{
+  padding:28px 6%;
+  border-top:1px solid rgba(255,255,255,0.02);
+}
+.about h2, .contact h2{ margin-top:0; }
+
+/* Footer */
+footer{
+  padding:18px 6%;
+  text-align:center;
+  color:#bfc7cc;
+  border-top:1px solid rgba(255,255,255,0.02);
+  font-size:0.9rem;
+}
+
+/* Responsive tweaks */
+@media (max-width:640px){
+  .hero-inner h2{ font-size:1.4rem; }
+  .top-nav{ display:none; }
+}
